@@ -18,7 +18,7 @@ let package = Package(
         .package(url: "https://github.com/TCMPP-Team/Brotli.git", from: "1.1.1"),
         .package(url: "https://github.com/TCMPP-Team/PromiseObjC.git", from: "0.7.1"),
         .package(url: "https://github.com/TCMPP-Team/SocketRocket.git", from: "0.5.1"),
-        .package(url: "https://github.com/TCMPP-Team/Tars.git", from: "1.6.0"),
+        .package(url: "https://github.com/TCMPP-Team/Tars.git", from: "1.6.1"),
     ],
     targets: [
         .binaryTarget(
