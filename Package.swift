@@ -23,8 +23,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "TCMPPSDK",
-            url: "https://tmf-warehouse-1314481471.cos.ap-beijing.myqcloud.com/tcmpp/ios-sdk/TCMPPSDK/2.4.7/TCMPPSDK_2.4.7.zip",
-                        checksum: "5a0fe2425ed3dbeafda50ea6665ca9c9be5bb283beb36ea5295e8ca6cff38f5e"
+            url: "https://tmf-warehouse-1314481471.cos.ap-beijing.myqcloud.com/tcmpp/ios-sdk/TCMPPSDK/2.4.8/TCMPPSDK_2.4.8.zip",
+                        checksum: "039d177589b4ec7ae2016c8009f9bda89420653e9173889528403773fc69e0b1"
         ),
         .target(
             name: "TCMPPSDKWrapper",
